@@ -1,0 +1,154 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "John",
+      "location": "india",
+      "phone": "1234567890",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Kim",
+      "location": "US",
+      "phone": "98876543213",
+      "courses": [
+        "Python",
+        "Appium"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Smith",
+      "location": "Canada",
+      "phone": "165498765",
+      "courses": [
+        "C#",
+        "RestAPI"
+      ]
+    },
+    {
+      "id": "7e26",
+      "name": "tej3xvcb5yn",
+      "location": "India",
+      "phone": "9876543210",
+      "courses": [
+        "JS",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "0793",
+      "name": "tej91iwegx7",
+      "location": "India",
+      "phone": "9876543210",
+      "courses": [
+        "JS",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "e0cc",
+      "name": "tej5jcdudk8",
+      "location": "India",
+      "phone": "9876543210",
+      "courses": [
+        "JS",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "63a9",
+      "name": "tejr227xze0",
+      "location": "India",
+      "phone": "9876543210",
+      "courses": [
+        "JS",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "a31f",
+      "name": "tejktkz3yki",
+      "location": "India",
+      "phone": "9876543210",
+      "courses": [
+        "JS",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "2dd5",
+      "name": "tejupaxeu4w",
+      "location": "India",
+      "phone": "9876543210",
+      "courses": [
+        "JS",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "49c3",
+      "name": "tejkvrvijcu",
+      "location": "India",
+      "phone": "9876543210",
+      "courses": [
+        "JS",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "14b2",
+      "name": "tejdzqae7jy",
+      "location": "India",
+      "phone": "9876543210",
+      "courses": [
+        "JS",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "b1d7",
+      "name": "tejfta0nyj9",
+      "location": "India",
+      "phone": "9876543210",
+      "courses": [
+        "JS",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "5b9e",
+      "name": "tej3svwx2qc",
+      "location": "India",
+      "phone": "9876543210",
+      "courses": [
+        "JS",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "9b6e",
+      "name": "tejcmfzg7z4",
+      "location": "India",
+      "phone": "9876543210",
+      "courses": [
+        "JS",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "1c14",
+      "name": "tejqldfmxik",
+      "location": "India",
+      "phone": "9876543210",
+      "courses": [
+        "JS",
+        "Selenium"
+      ]
+    }
+  ]
+}
